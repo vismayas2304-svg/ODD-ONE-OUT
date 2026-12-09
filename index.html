@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Odd One Out</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🧩 Odd One Out</h1>
+    <p class="subtitle">Find the picture that is different!</p>
+
+    <div class="top-bar">
+      <span id="level">Level 1</span>
+      <span id="question">Question 1 of 4</span>
+      <span id="score">Score: 0</span>
+    </div>
+
+    <div class="progress-container">
+      <div id="progress"></div>
+    </div>
+
+    <div class="controls">
+      <button onclick="repeatQuestion()">🔊 Listen Again</button>
+      <button onclick="toggleMute()" id="muteButton">🔇 Mute</button>
+    </div>
+
+    <h2 id="instruction">Find the odd one out!</h2>
+
+    <div class="options" id="options"></div>
+
+    <p id="feedback">Choose the different picture.</p>
+
+    <button id="nextButton" onclick="nextQuestion()" disabled>
+      Next Question ➜
+    </button>
+
+    <div id="finalScreen" class="final-screen hidden">
+      <h1>🎉 Amazing Work! 🎉</h1>
+      <h2>You completed all 3 levels!</h2>
+      <p id="finalScore"></p>
+      <p>You are a superstar! ⭐</p>
+      <button onclick="restartGame()">Play Again 🔄</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
